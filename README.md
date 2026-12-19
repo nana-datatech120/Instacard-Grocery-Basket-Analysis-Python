@@ -3,7 +3,7 @@
 ## 1. Project Background & Business Objectives
 **Instacart** is an online grocery platform operating via a mobile app. While the company has strong overall sales, marketing and sales stakeholders want deeper visibility into purchasing patterns to transition from generic promotions to targeted, customer-segmented marketing strategies.
 
-Using Python for end-to-end exploratory data analysis (EDA) and visualization, this project addresses key business questions:
+Using Python for **end-to-end exploratory data analysis (EDA) and visualization**, this project addresses **key business questions**:
 
 1. The sales team needs to know what the busiest days of the week and hours of the day are (i.e., the days and times with the most orders) in order to schedule ads at times when there are fewer orders.
 2. They also want to know whether there are particular times of the day when people spend the most money, as this might inform the type of products they advertise at these times.
@@ -29,7 +29,7 @@ Using Python for end-to-end exploratory data analysis (EDA) and visualization, t
 
 ---
 
-## 3. Key Analytical Dimensions & Visual Outputs （改成insights & recommendations）
+## 3. Key finding & insights (改tittle下的内容）
 This repository highlights exploratory findings and visual assets across:
 * **Ordering Behavior & Seasonality:** Order volume by day of week, hour of day, and spending trends over time (`bar_day_counts.png`, `hist_orders_hour_of_day.png`, `line_time_of_day_spend.png`)
 * **Loyalty & Regional Insights:** Customer loyalty distribution and regional spending habits (`pie_loyalty_users.png`, `bar_ordering_habit_loyalty.png`, `region_spending_habit_2.png`)
