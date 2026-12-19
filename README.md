@@ -1,6 +1,6 @@
 # Instacart Grocery Basket Analysis (Python)
 
-## 1. Project Background & Business Objectives （改）
+## 1. Project Background & Business Objectives
 **Instacart** is an online grocery platform operating via a mobile app. While the company has strong overall sales, marketing and sales stakeholders want deeper visibility into purchasing patterns to transition from generic promotions to targeted, customer-segmented marketing strategies.
 
 Using Python for end-to-end exploratory data analysis (EDA) and visualization, this project addresses key business questions:
