@@ -39,7 +39,7 @@ This repository highlights exploratory findings and visual assets across:
 * **Customer Profiling & Segmentation:** Age, income, and family status distributions across departments and price ranges (`bar_age_profiles.png`, `bar_income_profile.png`, `bar_family_profile.png`, `heatmap_customer_segmentation.png`)
 * **Product & Department Performance:** Department popularity and top produce items (`department_popularity.png`, `bar_top_produce.png`, `stacked_top_5_produce.png`)
 
-*(Tip: Insert 1–2 key charts here using `![Chart Name](visualizations/your_chart.png)` to showcase visuals directly on the homepage!)*
+**(Tip: Insert 1–2 key charts here using `![Chart Name](visualizations/your_chart.png)` to showcase visuals directly on the homepage!)** 
 
 ---
 
@@ -48,4 +48,4 @@ This repository highlights exploratory findings and visual assets across:
 ├── scripts/         # Jupyter Notebooks (.ipynb) covering EDA, cleaning, merging & visualization
 ├── visualizations/  # Exported PNG charts from Python analysis
 ├── reports/         # Final Excel report (4.10 Final Report.xlsx) & Project Brief (.pdf)
-└── README.md        # Project overview, workflow, and repository guide
+└── README.md        # Project overview, workflow, and insights
