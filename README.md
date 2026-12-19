@@ -16,7 +16,8 @@ Using Python for **end-to-end exploratory data analysis (EDA) and visualization*
 - 5d) Is there a connection between age and family status in terms of ordering habits?
 - 5e) What different classifications does the demographic information suggest? Age? Income? Certain types of goods? Family status?
 
- ** Note** : <img width="497" height="235" alt="orders_dow " src="https://github.com/user-attachments/assets/8f5b1312-fd47-4403-a96b-a44a1a008881" />
+ **Note** : 
+      <img width="497" height="235" alt="orders_dow " src="https://github.com/user-attachments/assets/8f5b1312-fd47-4403-a96b-a44a1a008881" />
 
 ---
 
