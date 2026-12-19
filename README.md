@@ -47,5 +47,5 @@ This repository highlights exploratory findings and visual assets across:
 ```text
 ├── scripts/         # Jupyter Notebooks (.ipynb) covering EDA, cleaning, merging & visualization
 ├── visualizations/  # Exported PNG charts from Python analysis
-├── reports/         # Final Excel report (4.10 Final Report.xlsx) & Project Brief (.pdf)
+├── reports/         # Final Excel report (4.10 Final Report.xlsx)
 └── README.md        # Project overview, workflow, and insights
