@@ -32,12 +32,17 @@ Using Python for **end-to-end exploratory data analysis (EDA) and visualization*
 
 ---
 
-## 3. Key finding & insights (改tittle下的内容）
-This repository highlights exploratory findings and visual assets across:
-* **Ordering Behavior & Seasonality:** Order volume by day of week, hour of day, and spending trends over time (`bar_day_counts.png`, `hist_orders_hour_of_day.png`, `line_time_of_day_spend.png`)
-* **Loyalty & Regional Insights:** Customer loyalty distribution and regional spending habits (`pie_loyalty_users.png`, `bar_ordering_habit_loyalty.png`, `region_spending_habit_2.png`)
-* **Customer Profiling & Segmentation:** Age, income, and family status distributions across departments and price ranges (`bar_age_profiles.png`, `bar_income_profile.png`, `bar_family_profile.png`, `heatmap_customer_segmentation.png`)
-* **Product & Department Performance:** Department popularity and top produce items (`department_popularity.png`, `bar_top_produce.png`, `stacked_top_5_produce.png`)
+## 3. Key Findings & Insights
+
+* **Peak Ordering Days & Hours (`bar_day_counts`, `hist_ords_hours_of_day`):** Weekends (Saturday and Sunday) generate the highest order volume. Most orders are placed between late morning and early afternoon (**10 AM – 2 PM**), while late-night and early-morning hours (**1 AM – 5 AM**) see minimal activity.
+* **Spending by Hour of Day (`line_time_of_day_spend`):** Average spending per hour remains relatively stable overall, with a noticeable peak in the early morning (**around 4 AM – 5 AM**) and a dip in mid-morning (**around 9 AM – 10 AM**).
+* **Product Price Ranges (`bar_price_range`):** Most items fall into the **mid-range ($5 – $15)** tier; high-range products (**over $15**) make up a small portion of total sales.
+* **Department & Product Popularity (`department_popularity`):** **Produce** is the most popular department overall, supported by a breakdown of the top 10 most ordered produce items.
+* **Customer Loyalty Distribution (`pie_loyalty_users`):** **Regular customers** represent the largest user segment.
+* **Spending by Loyalty Status (`bar_ordering_habit_loyalty`):** Across all loyalty groups, **low spenders** make up the majority of customers; because **regular customers** form the largest segment, they present a strong opportunity for targeted promotions.
+* **Regional Spending Habits (`region_spending_habit_2`):** Low spenders consistently outnumber high spenders in every region, though the **Midwest, South, and West** show slightly higher shares of high spenders compared to the **Northeast**.
+* **Age & Family Status (`customer_segmentation`):** Spending behavior is consistently dominated by low spenders across all demographic groups. **Middle-aged customers** (both with large families and without dependents) are slightly more likely to be high spenders, while **senior customers** and **young adults** display similar ordering patterns.
+* **Additional Demographic Classifications (Task 4.10):** Dietary/eating habits and **income levels** also reveal distinct ordering patterns across the days of the week.
 
 **(Tip: Insert 1–2 key charts here using `![Chart Name](visualizations/your_chart.png)` to showcase visuals directly on the homepage!)** 
 
