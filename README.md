@@ -44,7 +44,14 @@ Using Python for **end-to-end exploratory data analysis (EDA) and visualization*
 * **Age & Family Status (`customer_segmentation`):** Spending behavior is consistently dominated by low spenders across all demographic groups. **Middle-aged customers** (both with large families and without dependents) are slightly more likely to be high spenders, while **senior customers** and **young adults** display similar ordering patterns.
 * **Additional Demographic Classifications (Task 4.10):** Dietary/eating habits and **income levels** also reveal distinct ordering patterns across the days of the week.
 
-**(Tip: Insert 1–2 key charts here using `![Chart Name](visualizations/your_chart.png)` to showcase visuals directly on the homepage!)** 
+
+
+**Visualizations Examples**
+
+      ![pie_loyalty_users](<img width="640" height="480" alt="pie_loyalty_users" src="https://github.com/user-attachments/assets/3623f2b0-dc23-44a1-a82f-44e33de74a80" />)
+      ![bar_top_produce] (<img width="640" height="480" alt="bar_top_produce" src="https://github.com/user-attachments/assets/4f1be104-b41a-45eb-930a-5596eea3a17d" /> )
+
+
 
 ---
 
