@@ -48,7 +48,8 @@ Using Python for **end-to-end exploratory data analysis (EDA) and visualization*
 
 * **Visualizations Examples**
 
-<img width="640" height="480" alt="pie_loyalty_users" src="https://github.com/user-attachments/assets/3623f2b0-dc23-44a1-a82f-44e33de74a80" />
+<img width="640" height="480" alt="bar_day_counts" src="https://github.com/user-attachments/assets/0a9af43b-1245-4233-99d4-e0aa8f550dde" />
+
 
 <img width="640" height="480" alt="bar_top_produce" src="https://github.com/user-attachments/assets/4f1be104-b41a-45eb-930a-5596eea3a17d" />
 
